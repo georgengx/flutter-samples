@@ -2,7 +2,6 @@
 .atom/
 .idea/
 .fvm/
-.vscode/
 **/.fvm/
 
 .packages
@@ -54,3 +53,5 @@ build/
 /packages/dart_client/example/ios/Flutter/.last_build_id
 /packages/dart_client/example/ios/Runner.xcodeproj/project.pbxproj
 
+config.bat
+node_modules
